@@ -1,0 +1,25 @@
+{
+  "name": "objection_tutorial",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "make-seed":"npx knex seed:make dev --knexfile ./db/knexfile.js",
+    "migrate":"npx knex migrate:latest --knexfile ./db/knexfile.js",
+    "seed":"npx knex seed:run --knexfile ./db/knexfile.js",
+    "down":"npx knex migrate:down --knexfile ./db/knexfile.js",
+    "dev":"nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "knex": "^3.1.0",
+    "nodeman": "^1.1.2",
+    "nodemon": "^3.1.10",
+    "objection": "^3.1.5",
+    "pg": "^8.16.3"
+  }
+}
